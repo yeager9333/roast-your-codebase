@@ -1,0 +1,1 @@
+Our test suite has 94% coverage and has never caught a real bug — it only ever fails when you rename a variable it was emotionally attached to.
